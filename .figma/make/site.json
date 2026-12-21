@@ -1,0 +1,10 @@
+{
+  "description": "Manage Indian solar EPC leads, customer KYC, and live rooftop solar quotes with PM Surya Ghar subsidy calculations, project tracking, and GST billing.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
